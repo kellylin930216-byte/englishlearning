@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>多益模擬測驗</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        .section-title {
+            font-size: 24px;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+        .question {
+            margin: 20px 0;
+            padding: 10px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .question p {
+            font-size: 16px;
+        }
+        .choices {
+            list-style-type: none;
+            padding: 0;
+        }
+        .choices li {
+            margin: 10px 0;
+        }
+        .submit-btn {
+            display: block;
+            margin: 30px auto;
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .submit-btn:hover {
+            background-color: #45a049;
+        }
+        .result {
+            margin-top: 20px;
+            font-size: 18px;
+            text-align: center;
+        }
+        .answer-explanation {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #f1f1f1;
+            border-radius: 5px;
+        }
+        .article {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>多益閱讀測驗模擬</h1>
+
+    <form id="quizForm">
+        <!-- 第一大題：銷售與行銷 1 -->
+        <div class="section-title">閱讀理解 - 1</div>
+
+        <div class="article">
+            <p><strong>文章 1:</strong></p>
+            <p>In today's highly competitive market, businesses are constantly looking for ways to attract more customers and increase sales. One of the most effective strategies is through promotional activities. Companies often offer limited-time discounts, bundle deals, and seasonal sales events to create a sense of urgency and encourage customers to make a purchase.</p>
+            <p>Advertising also plays a crucial role in the success of promotional campaigns. A well-crafted advertisement can grab the attention of potential customers, convey the key benefits of a product or service, and persuade them to take action. Many companies use a combination of online and offline advertising channels, such as social media, television, print, and outdoor billboards, to reach a wider audience.</p>
+            <p>For instance, a clothing retailer might launch a summer sale campaign, offering a 20% discount on all items in the store. To promote this sale, they may use social media ads, posters in malls, and television commercials to spread the word. The goal is to create excitement and drive more foot traffic to the store or website.</p>
+            <p>In addition to discounts, companies often rely on loyalty programs to retain customers and encourage repeat purchases. By offering rewards points or exclusive discounts to repeat buyers, businesses can create long-term customer loyalty and increase their sales over time.</p>
+        </div>
+
+        <!-- 第一大題問題 -->
+        <div class="question">
+            <p><strong>問題 1:</strong> What is one effective strategy to increase sales mentioned in the article?</p>
+            <ul class="choices">
+                <li><input type="radio" name="q1" value="a" onclick="showAnswer(1, 'a')"> Offering discounts and bundle deals.</li>
+                <li><input type="radio" name="q1" value="b" onclick="showAnswer(1, 'b')"> Decreasing advertising spending.</li>
+                <li><input type="radio" name="q1" value="c" onclick="showAnswer(1, 'c')"> Reducing the number of products available.</li>
+                <li><input type="radio" name="q1" value="d" onclick="showAnswer(1, 'd')"> Ignoring customer feedback.</li>
+            </ul>
+            <div id="answer1" class="answer-explanation"></div>
+        </div>
+
+        <div class="question">
+            <p><strong>問題 2:</strong> How does advertising contribute to promotional campaigns?</p>
+            <ul class="choices">
+                <li><input type="radio" name="q2" value="a" onclick="showAnswer(2, 'a')"> By increasing product prices.</li>
+                <li><input type="radio" name="q2" value="b" onclick="showAnswer(2, 'b')"> By grabbing customers' attention and persuading them to buy.</li>
+                <li><input type="radio" name="q2" value="c" onclick="showAnswer(2, 'c')"> By focusing on long-term customer relationships.</li>
+                <li><input type="radio" name="q2" value="d" onclick="showAnswer(2, 'd')"> By avoiding discounts and promotions.</li>
+            </ul>
+            <div id="answer2" class="answer-explanation"></div>
+        </div>
+
+        <div class="question">
+            <p><strong>問題 3:</strong> What channels do companies use for advertising, according to the article?</p>
+            <ul class="choices">
+                <li><input type="radio" name="q3" value="a" onclick="showAnswer(3, 'a')"> Only social media.</li>
+                <li><input type="radio" name="q3" value="b" onclick="showAnswer(3, 'b')"> A combination of online and offline channels, including social media, television, print, and billboards.</li>
+                <li><input type="radio" name="q3" value="c" onclick="showAnswer(3, 'c')"> Only outdoor billboards.</li>
+                <li><input type="radio" name="q3" value="d" onclick="showAnswer(3, 'd')"> Only print advertisements in newspapers.</li>
+            </ul>
+            <div id="answer3" class="answer-explanation"></div>
+        </div>
+
+        <div class="question">
+            <p><strong>問題 4:</strong> What is the goal of a promotional campaign, according to the article?</p>
+            <ul class="choices">
+                <li><input type="radio" name="q4" value="a" onclick="showAnswer(4, 'a')"> To increase the number of products in stock.</li>
+                <li><input type="radio" name="q4" value="b" onclick="showAnswer(4, 'b')"> To create excitement and encourage purchases.</li>
+                <li><input type="radio" name="q4" value="c" onclick="showAnswer(4, 'c')"> To reduce advertising expenses.</li>
+                <li><input type="radio" name="q4" value="d" onclick="showAnswer(4, 'd')"> To limit customer interaction with the product.</li>
+            </ul>
+            <div id="answer4" class="answer-explanation"></div>
+        </div>
+
+        <div class="question">
+            <p><strong>問題 5:</strong> How do loyalty programs help businesses?</p>
+            <ul class="choices">
+                <li><input type="radio" name="q5" value="a" onclick="showAnswer(5, 'a')"> By offering rewards to customers for their loyalty.</li>
+                <li><input type="radio" name="q5" value="b" onclick="showAnswer(5, 'b')"> By discouraging repeat purchases.</li>
+                <li><input type="radio" name="q5" value="c" onclick="showAnswer(5, 'c')"> By increasing the initial price of products.</li>
+                <li><input type="radio" name="q5" value="d" onclick="showAnswer(5, 'd')"> By reducing the number of products available.</li>
+            </ul>
+            <div id="answer5" class="answer-explanation"></div>
+        </div>
+
+        <!-- 第二大題：銷售與行銷 2 -->
+        <div class="section-title">閱讀理解 - 2</div>
+
+        <div class="article">
+            <p><strong>文章 2:</strong></p>
+            <p>In the world of digital marketing, email campaigns are one of the most effective ways to engage with customers. Brands often send out newsletters, promotions, and personalized offers to their subscribers. These emails are crafted to resonate with the audience, highlighting relevant products or services based on past behavior or preferences.</p>
+            <p>Another popular marketing tool is influencer marketing, where companies collaborate with social media influencers to promote their products. Influencers can reach a large audience quickly, and their recommendations often carry more weight with their followers compared to traditional advertising.</p>
+            <p>Additionally, search engine optimization (SEO) plays a crucial role in driving traffic to a company's website. By optimizing website content with relevant keywords and improving site structure, companies can rank higher on search engines like Google, making it easier for potential customers to find their products.</p>
+            <p>Finally, data analytics is becoming increasingly important in marketing. By analyzing customer data, businesses can make more informed decisions about their campaigns, targeting the right audience with the right message at the right time.</p>
+        </div>
+
+        <!-- 第二大題問題 -->
+        <div class="question">
+            <p><strong>問題 6:</strong> What is one way brands engage with customers online?</p>
+            <ul class="choices">
+                <li><input type="radio" name="q6" value="a" onclick="showAnswer(6, 'a')"> By sending newsletters and personalized offers.</li>
+                <li><input type="radio" name="q6" value="b" onclick="showAnswer(6, 'b')"> By reducing their online presence.</li>
+                <li><input type="radio" name="q6" value="c" onclick="showAnswer(6, 'c')"> By avoiding email communication.</li>
+                <li><input type="radio" name="q6" value="d" onclick="showAnswer(6, 'd')"> By removing their product listings from websites.</li>
+            </ul>
+            <div id="answer6" class="answer-explanation"></div>
+        </div>
+
+        <div class="question">
+            <p><strong>問題 7:</strong> What is influencer marketing?</p>
+            <ul class="choices">
+                <li><input type="radio" name="q7" value="a" onclick="showAnswer(7, 'a')"> A form of advertising using social media influencers to promote products.</li>
+                <li><input type="radio" name="q7" value="b" onclick="showAnswer(7, 'b')"> A method of increasing the number of emails sent to customers.</li>
+                <li><input type="radio" name="q7" value="c" onclick="showAnswer(7, 'c')"> A technique for improving website search engine rankings.</li>
+                <li><input type="radio" name="q7" value="d" onclick="showAnswer(7, 'd')"> A way of increasing the product prices for high-demand items.</li>
+            </ul>
+            <div id="answer7" class="answer-explanation"></div>
+        </div>
+
+        <div class="question">
+            <p><strong>問題 8:</strong> What is the role of SEO in marketing?</p>
+            <ul class="choices">
+                <li><input type="radio" name="q8" value="a" onclick="showAnswer(8, 'a')"> To optimize content and improve website ranking on search engines.</li>
+                <li><input type="radio" name="q8" value="b" onclick="showAnswer(8, 'b')"> To reduce the number of customers visiting a website.</li>
+                <li><input type="radio" name="q8" value="c" onclick="showAnswer(8, 'c')"> To increase email subscriptions.</li>
+                <li><input type="radio" name="q8" value="d" onclick="showAnswer(8, 'd')"> To improve customer service response time.</li>
+            </ul>
+            <div id="answer8" class="answer-explanation"></div>
+        </div>
+
+        <div class="question">
+            <p><strong>問題 9:</strong> How can companies use customer data in marketing?</p>
+            <ul class="choices">
+                <li><input type="radio" name="q9" value="a" onclick="showAnswer(9, 'a')"> By analyzing data to make informed marketing decisions.</li>
+                <li><input type="radio" name="q9" value="b" onclick="showAnswer(9, 'b')"> By ignoring customer behavior and preferences.</li>
+                <li><input type="radio" name="q9" value="c" onclick="showAnswer(9, 'c')"> By limiting product offerings.</li>
+                <li><input type="radio" name="q9" value="d" onclick="showAnswer(9, 'd')"> By decreasing website traffic.</li>
+            </ul>
+            <div id="answer9" class="answer-explanation"></div>
+        </div>
+
+        <div class="question">
+            <p><strong>問題 10:</strong> What is the importance of data analytics in marketing?</p>
+            <ul class="choices">
+                <li><input type="radio" name="q10" value="a" onclick="showAnswer(10, 'a')"> It helps businesses make informed decisions based on customer data.</li>
+                <li><input type="radio" name="q10" value="b" onclick="showAnswer(10, 'b')"> It increases the number of products offered.</li>
+                <li><input type="radio" name="q10" value="c" onclick="showAnswer(10, 'c')"> It reduces the importance of online advertising.</li>
+                <li><input type="radio" name="q10" value="d" onclick="showAnswer(10, 'd')"> It lowers the cost of marketing campaigns.</li>
+            </ul>
+            <div id="answer10" class="answer-explanation"></div>
+        </div>
+
+        <button type="button" class="submit-btn" onclick="showResults()">查看結果</button>
+    </form>
+
+    <div id="result" class="result"></div>
+
+    <script>
+        // 答案詳解
+        var correctAnswers = {
+            q1: "a",
+            q2: "b",
+            q3: "b",
+            q4: "b",
+            q5: "a",
+            q6: "a",
+            q7: "a",
+            q8: "a",
+            q9: "a",
+            q10: "a"
+        };
+
+        var explanations = {
+            q1: "Offering discounts and bundle deals are effective strategies to increase sales by attracting more customers.",
+            q2: "Advertising helps by grabbing customers' attention and persuading them to make a purchase.",
+            q3: "Companies use a combination of online and offline advertising channels, such as social media, television, print, and billboards, to reach a wider audience.",
+            q4: "The goal of promotional campaigns is to create excitement and encourage customers to make purchases.",
+            q5: "Loyalty programs help businesses retain customers and encourage repeat purchases by offering rewards.",
+            q6: "Brands engage with customers online by sending newsletters and personalized offers.",
+            q7: "Influencer marketing involves collaborating with social media influencers to promote products.",
+            q8: "SEO helps improve website ranking on search engines, making it easier for customers to find the business.",
+            q9: "By analyzing customer data, businesses can make more informed decisions about their marketing campaigns.",
+            q10: "Data analytics is important because it helps businesses make informed decisions based on customer data."
+        };
+
+        // 顯示答案和詳解
+        function showAnswer(questionNumber, selectedAnswer) {
+            var answerDiv = document.getElementById("answer" + questionNumber);
+            var correctAnswer = correctAnswers["q" + questionNumber];
+            
+            if (selectedAnswer === correctAnswer) {
+                answerDiv.innerHTML = "<strong>正確！</strong> " + explanations["q" + questionNumber];
+                answerDiv.style.backgroundColor = "#d4edda";
+            } else {
+                answerDiv.innerHTML = "<strong>錯誤！</strong> " + explanations["q" + questionNumber];
+                answerDiv.style.backgroundColor = "#f8d7da";
+            }
+        }
+
+        // 顯示結果
+        function showResults() {
+            var score = 0;
+            for (var i = 1; i <= 10; i++) {
+                var selectedOption = document.querySelector(`input[name="q${i}"]:checked`);
+                if (selectedOption && selectedOption.value === correctAnswers[`q${i}`]) {
+                    score++;
+                }
+            }
+            var resultMessage = `你的分數是 ${score} / 10`;
+            document.getElementById("result").innerText = resultMessage;
+        }
+    </script>
+
+</body>
+</html>
